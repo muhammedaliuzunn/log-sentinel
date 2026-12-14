@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>log-sentinel · Security console</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#exceptions">Skip to exceptions</a>
+
+  <header class="console-bar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">log-sentinel</span>
+      <span class="brand-sub">Security console</span>
+    </div>
+    <dl class="status-strip">
+      <div><dt>Data up to</dt><dd id="data-end">–</dd></div>
+      <div><dt>Baseline</dt><dd id="baseline">–</dd></div>
+      <div><dt>Last refresh</dt><dd id="refreshed">–</dd></div>
+      <div><dt>Link</dt><dd id="link-state" data-state="wait">Connecting</dd></div>
+    </dl>
+  </header>
+
+  <main>
+    <section id="exceptions" class="panel exceptions" aria-labelledby="exc-title" tabindex="-1">
+      <div class="panel-head">
+        <h2 id="exc-title">Active exceptions</h2>
+        <span class="count" id="exc-count">–</span>
+      </div>
+      <ol id="exc-list" class="exc-list"></ol>
+    </section>
+
+    <section class="panel" aria-labelledby="ov-title">
+      <div class="panel-head">
+        <h2 id="ov-title">Overview <span class="head-note">last 24 h against the previous days’ range</span></h2>
+      </div>
+      <div id="metrics" class="metrics" role="list"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="trend-title">
+      <div class="panel-head">
+        <h2 id="trend-title">Hostile activity per hour</h2>
+        <ul id="trend-legend" class="legend"></ul>
+      </div>
+      <div id="trend" class="trend"></div>
+    </section>
+
+    <div class="split">
+      <section class="panel" aria-labelledby="thr-title">
+        <div class="panel-head">
+          <h2 id="thr-title">Threat sources</h2>
+          <span class="head-note">select a row for detail</span>
+        </div>
+        <div class="table-wrap">
+          <table class="threats">
+            <thead>
+              <tr>
+                <th scope="col">Pri</th>
+                <th scope="col">Source IP</th>
+                <th scope="col">Country</th>
+                <th scope="col">Seen in</th>
+                <th scope="col" class="num">Score</th>
+                <th scope="col">Last seen</th>
+              </tr>
+            </thead>
+            <tbody id="threat-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside id="detail" class="panel detail" aria-labelledby="detail-title">
+        <div class="panel-head"><h2 id="detail-title" tabindex="-1">Detail</h2></div>
+        <div id="detail-body" class="detail-body">
+          <p class="muted">Select an exception or a threat source to inspect it here.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="panel" aria-labelledby="bd-title">
+      <div class="panel-head"><h2 id="bd-title">Breakdown</h2></div>
+      <div class="breakdowns">
+        <div><h3>IDS alert types</h3><ol id="bd-ids" class="bars"></ol></div>
+        <div><h3>Targeted SSH users</h3><ol id="bd-ssh" class="bars"></ol></div>
+        <div><h3>Web attack categories</h3><ol id="bd-web" class="bars"></ol></div>
+        <div><h3>Source countries</h3><ol id="bd-geo" class="bars"></ol></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="foot"></footer>
+</body>
+</html>
