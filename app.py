@@ -13,9 +13,16 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from sentinel.detect import detect_ssh_bruteforce, detect_web_scanners, tag_web_attacks, threat_score
+from sentinel.detect import (
+    correlate_sources,
+    detect_ssh_bruteforce,
+    detect_web_scanners,
+    summarize_network,
+    tag_web_attacks,
+    threat_score,
+)
 from sentinel.geo import GeoLookup
-from sentinel.parsers import parse_access_log, parse_auth_log
+from sentinel.parsers import parse_access_log, parse_auth_log, parse_threat_hunter
 
 SAMPLE_DIR = Path(__file__).resolve().parent / "data" / "sample"
 ACCENT = "#39FF14"
@@ -52,19 +59,21 @@ def style_fig(fig: go.Figure, height: int = 340) -> go.Figure:
 
 
 @st.cache_data(show_spinner=False)
-def load(auth_bytes: bytes | None, access_bytes: bytes | None, year: int):
-    auth_lines = io.StringIO(auth_bytes.decode("utf-8", errors="replace")) if auth_bytes else []
-    access_lines = io.StringIO(access_bytes.decode("utf-8", errors="replace")) if access_bytes else []
-    auth = parse_auth_log(auth_lines, year=year)
-    access = parse_access_log(access_lines)
-    # Use naive UTC timestamps everywhere so the two sources line up on one timeline.
+def load(auth_bytes: bytes | None, access_bytes: bytes | None, net_bytes: bytes | None, year: int):
+    def lines(b: bytes | None):
+        return io.StringIO(b.decode("utf-8", errors="replace")) if b else []
+
+    auth = parse_auth_log(lines(auth_bytes), year=year)
+    access = parse_access_log(lines(access_bytes))
+    network = parse_threat_hunter(lines(net_bytes))
+    # Use naive UTC timestamps everywhere so the sources line up on one timeline.
     access["timestamp"] = access["timestamp"].dt.tz_convert("UTC").dt.tz_localize(None)
-    return auth, access
+    return auth, access, network
 
 
 # --- Sidebar ---------------------------------------------------------------
 st.sidebar.title("🛡️ log-sentinel")
-st.sidebar.caption("SSH & web log threat analysis")
+st.sidebar.caption("SSH, web & network IDS threat analysis")
 
 source = st.sidebar.radio("Data source", ["Sample data", "Upload my logs"])
 if source == "Sample data":
@@ -73,12 +82,16 @@ if source == "Sample data":
         st.stop()
     auth_bytes = (SAMPLE_DIR / "auth.log").read_bytes()
     access_bytes = (SAMPLE_DIR / "access.log").read_bytes()
+    net_path = SAMPLE_DIR / "alerts.json"
+    net_bytes = net_path.read_bytes() if net_path.exists() else None
     st.sidebar.info("Synthetic data. IPs are from RFC 5737 documentation ranges.")
 else:
     up_auth = st.sidebar.file_uploader("auth.log / secure (sshd)", type=None)
     up_access = st.sidebar.file_uploader("access.log (nginx/apache combined)", type=None)
     auth_bytes = up_auth.getvalue() if up_auth else None
     access_bytes = up_access.getvalue() if up_access else None
+    up_net = st.sidebar.file_uploader("alerts.json (threat-hunter)", type=None)
+    net_bytes = up_net.getvalue() if up_net else None
     st.sidebar.caption("Files are processed in memory and never stored.")
 
 year = st.sidebar.number_input("auth.log year", 2000, 2100, 2026, help="Syslog lines have no year.")
@@ -89,27 +102,32 @@ bf_window = st.sidebar.selectbox("Brute force window", ["1min", "5min", "10min",
 min_404 = st.sidebar.slider("Scanner: min 404 responses", 5, 200, 20)
 min_attacks = st.sidebar.slider("Scanner: min attack-like requests", 1, 50, 3)
 
-auth, access = load(auth_bytes, access_bytes, int(year))
+auth, access, network = load(auth_bytes, access_bytes, net_bytes, int(year))
 
-if auth.empty and access.empty:
+if auth.empty and access.empty and network.empty:
     st.title("🛡️ log-sentinel")
-    st.info("Upload an `auth.log` and/or `access.log` from the sidebar, or switch to **Sample data**.")
+    st.info("Upload `auth.log`, `access.log` and/or threat-hunter `alerts.json` from the sidebar, "
+            "or switch to **Sample data**.")
     st.stop()
 
 # Time filter
-all_ts = pd.concat([auth["timestamp"], access["timestamp"]])
+all_ts = pd.concat([auth["timestamp"], access["timestamp"], network["timestamp"]])
 t_min, t_max = all_ts.min().date(), all_ts.max().date()
 date_range = st.sidebar.date_input("Date range", (t_min, t_max), min_value=t_min, max_value=t_max)
 if isinstance(date_range, tuple) and len(date_range) == 2:
     lo, hi = pd.Timestamp(date_range[0]), pd.Timestamp(date_range[1]) + pd.Timedelta(days=1)
     auth = auth[(auth["timestamp"] >= lo) & (auth["timestamp"] < hi)]
     access = access[(access["timestamp"] >= lo) & (access["timestamp"] < hi)]
+    network = network[(network["timestamp"] >= lo) & (network["timestamp"] < hi)]
 
 # --- Analysis --------------------------------------------------------------
 geo = GeoLookup()
 bruteforce = detect_ssh_bruteforce(auth, threshold=bf_threshold, window=bf_window)
 scanners = detect_web_scanners(access, min_404=min_404, min_attacks=min_attacks)
-scores = threat_score(bruteforce, scanners)
+scores = threat_score(bruteforce, scanners, network)
+net_summary = summarize_network(network)
+correlated = correlate_sources(auth, access, network)
+net_alerts = network[network["type"] != "ips_ban"]
 tagged = tag_web_attacks(access) if not access.empty else access.assign(attack=None, scanner_ua=False)
 failed = auth[auth["event"].isin(["failed_password", "invalid_user"])]
 attacks = tagged[tagged["attack"].notna()]
@@ -117,20 +135,23 @@ compromised = bruteforce[bruteforce["succeeded_after"]] if not bruteforce.empty 
 
 # --- Header & KPIs ---------------------------------------------------------
 st.title("🛡️ log-sentinel")
-st.caption(f"`{len(auth):,}` auth events · `{len(access):,}` HTTP requests · geo source: {geo.source}")
+st.caption(f"`{len(auth):,}` auth events · `{len(access):,}` HTTP requests · `{len(network):,}` IDS alerts · "
+           f"geo source: {geo.source}")
 
 if not compromised.empty:
     ips = ", ".join(compromised["ip"])
     st.error(f"**Possible compromise:** a login succeeded after brute force from {ips}. Check these sessions now.")
 
-k = st.columns(5)
+k = st.columns(6)
 k[0].metric("Failed SSH logins", f"{len(failed):,}")
 k[1].metric("Brute-force IPs", f"{len(bruteforce):,}")
 k[2].metric("Web attack requests", f"{len(attacks):,}")
-k[3].metric("Scanner IPs", f"{len(scanners):,}")
-k[4].metric("Unique hostile IPs", f"{scores['ip'].nunique():,}")
+k[3].metric("IDS alerts", f"{len(net_alerts):,}")
+k[4].metric("Multi-source IPs", f"{len(correlated):,}", help="Hostile in 2+ of: network IDS, SSH, web")
+k[5].metric("Unique hostile IPs", f"{scores['ip'].nunique():,}")
 
-tab_overview, tab_ssh, tab_web, tab_map, tab_raw = st.tabs(["Overview", "SSH", "Web", "Map", "Raw data"])
+tab_overview, tab_net, tab_ssh, tab_web, tab_map, tab_raw = st.tabs(
+    ["Overview", "Network (threat-hunter)", "SSH", "Web", "Map", "Raw data"])
 
 # --- Overview --------------------------------------------------------------
 with tab_overview:
@@ -140,6 +161,7 @@ with tab_overview:
             [
                 failed.assign(kind="Failed SSH login")[["timestamp", "kind"]],
                 attacks.assign(kind="Web attack request")[["timestamp", "kind"]],
+                net_alerts.assign(kind="IDS alert")[["timestamp", "kind"]],
             ]
         )
         if not timeline.empty:
@@ -150,7 +172,7 @@ with tab_overview:
                 .stack().reset_index(name="events")
             )
             fig = px.area(tl, x="timestamp", y="events", color="kind", title="Hostile activity per hour",
-                          color_discrete_sequence=[ACCENT, "#22d3ee"])
+                          color_discrete_sequence=[ACCENT, "#22d3ee", "#f59e0b"])
             st.plotly_chart(style_fig(fig, 380), use_container_width=True)
     with c2:
         st.markdown("#### Top threats")
@@ -167,6 +189,72 @@ with tab_overview:
                 column_config={"score": st.column_config.ProgressColumn("score", min_value=0, max_value=100,
                                                                         format="%d")},
             )
+
+    st.markdown("#### Seen in multiple sources")
+    if correlated.empty:
+        st.caption("No IP is hostile in more than one source.")
+    else:
+        st.caption("These IPs were flagged by the network IDS **and/or** SSH **and/or** web logs, "
+                   "the strongest signal of a targeted attack.")
+        st.dataframe(correlated, hide_index=True, use_container_width=True)
+
+# --- Network (threat-hunter) ------------------------------------------------
+NET_LABELS = {
+    "syn_flood": "SYN Flood", "port_scan": "Port scan", "malicious_payload": "Malicious payload",
+    "arp_spoofing": "ARP spoofing (MITM)", "icmp_flood": "ICMP flood", "http_bruteforce": "HTTP brute force",
+    "dns_tunneling": "DNS tunneling", "other": "Other",
+}
+NET_COLORS = dict(zip(NET_LABELS.values(), CATEGORY_COLORS + ["#94a3b8", "#64748b"]))
+with tab_net:
+    if network.empty:
+        st.info("No threat-hunter data. Run [threat-hunter](https://github.com/muhammedaliuzunn/threat-hunter) "
+                "and upload the `alerts.json` it writes.")
+    else:
+        n = st.columns(4)
+        n[0].metric("Alerts", f"{len(net_alerts):,}")
+        n[1].metric("Attacker IPs", f"{net_alerts['ip'].nunique():,}")
+        n[2].metric("Blocked by IPS", f"{(network['type'] == 'ips_ban').sum():,}")
+        n[3].metric("Attack types", f"{net_alerts['type'].nunique():,}")
+
+        c1, c2 = st.columns(2)
+        with c1:
+            types = net_alerts["type"].map(NET_LABELS).value_counts().rename_axis("attack").reset_index(name="alerts")
+            fig = px.bar(types, x="alerts", y="attack", orientation="h", title="Alerts by attack type",
+                         color="attack", color_discrete_map=NET_COLORS)
+            fig.update_layout(showlegend=False)
+            fig.update_yaxes(autorange="reversed")
+            st.plotly_chart(style_fig(fig), use_container_width=True)
+        with c2:
+            daily = (net_alerts.assign(attack=net_alerts["type"].map(NET_LABELS))
+                     .groupby([pd.Grouper(key="timestamp", freq="1D"), "attack"]).size().reset_index(name="alerts"))
+            fig = px.bar(daily, x="timestamp", y="alerts", color="attack", title="Alerts per day",
+                         color_discrete_map=NET_COLORS)
+            fig.update_xaxes(title=None)
+            st.plotly_chart(style_fig(fig), use_container_width=True)
+
+        c1, c2 = st.columns(2)
+        with c1:
+            rates = net_alerts[net_alerts["type"].isin(["syn_flood", "port_scan", "http_bruteforce"])]
+            if not rates.empty:
+                fig = px.box(rates.assign(attack=rates["type"].map(NET_LABELS)), x="attack", y="rate",
+                             points="all", title="Attack intensity (SYN/10s · distinct ports · HTTP req/10s)",
+                             color="attack", color_discrete_map=NET_COLORS)
+                fig.update_layout(showlegend=False)
+                fig.update_xaxes(title=None)
+                st.plotly_chart(style_fig(fig), use_container_width=True)
+        with c2:
+            sigs = net_alerts["signature"].dropna()
+            if not sigs.empty:
+                sig = sigs.value_counts().rename_axis("signature").reset_index(name="hits")
+                fig = px.bar(sig, x="hits", y="signature", orientation="h", title="DPI signatures matched",
+                             color="hits", color_continuous_scale=SEQ)
+                fig.update_coloraxes(showscale=False)
+                fig.update_yaxes(autorange="reversed")
+                st.plotly_chart(style_fig(fig), use_container_width=True)
+
+        st.markdown("#### Attackers seen by the IDS")
+        st.dataframe(net_summary, hide_index=True, use_container_width=True)
+        st.caption("threat-hunter writes timestamps in the sensor's local time; SSH/web logs here are UTC.")
 
 # --- SSH -------------------------------------------------------------------
 with tab_ssh:
@@ -243,7 +331,7 @@ with tab_web:
 
 # --- Map -------------------------------------------------------------------
 with tab_map:
-    hostile = pd.concat([failed[["ip"]], attacks[["ip"]]])
+    hostile = pd.concat([failed[["ip"]], attacks[["ip"]], net_alerts[["ip"]]])
     if hostile.empty:
         st.info("No hostile events to map.")
     else:
@@ -265,12 +353,12 @@ with tab_map:
 
 # --- Raw -------------------------------------------------------------------
 with tab_raw:
-    which = st.radio("Dataset", ["auth", "access"], horizontal=True)
-    df = auth if which == "auth" else tagged
+    which = st.radio("Dataset", ["auth", "access", "network"], horizontal=True)
+    df = {"auth": auth, "access": tagged, "network": network}[which]
     query = st.text_input("Filter (IP, user or path contains)")
     if query:
         cols = [c for c in ("ip", "user", "path") if c in df.columns]
         mask = pd.concat([df[c].astype(str).str.contains(query, case=False, regex=False) for c in cols], axis=1).any(axis=1)
         df = df[mask]
-    st.dataframe(df.drop(columns=["raw"]), hide_index=True, use_container_width=True, height=480)
+    st.dataframe(df.drop(columns=["raw"], errors="ignore"), hide_index=True, use_container_width=True, height=480)
     st.download_button("Download CSV", df.to_csv(index=False).encode("utf-8"), f"{which}_filtered.csv", "text/csv")
