@@ -1,0 +1,495 @@
+{"timestamp": "2026-12-08 01:36:20", "src_ip": "203.0.113.197", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-08 01:36:31", "src_ip": "203.0.113.197", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-08 01:36:52", "src_ip": "203.0.113.197", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-08 01:37:20", "src_ip": "203.0.113.197", "type": "HTTP Brute Force", "details": "365 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 01:38:01", "src_ip": "203.0.113.197", "type": "SYN Flood (DoS)", "details": "414 SYN/10sn"}
+{"timestamp": "2026-12-08 01:45:22", "src_ip": "192.0.2.163", "type": "HTTP Brute Force", "details": "128 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 01:46:45", "src_ip": "192.0.2.163", "type": "HTTP Brute Force", "details": "73 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 01:47:24", "src_ip": "192.0.2.163", "type": "HTTP Brute Force", "details": "136 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 01:48:36", "src_ip": "192.0.2.163", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-08 01:49:45", "src_ip": "192.0.2.163", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-08 01:51:11", "src_ip": "192.0.2.163", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-08 01:51:29", "src_ip": "192.0.2.163", "type": "HTTP Brute Force", "details": "340 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 01:51:46", "src_ip": "192.0.2.163", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-08 01:53:01", "src_ip": "192.0.2.163", "type": "HTTP Brute Force", "details": "298 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 01:53:24", "src_ip": "192.0.2.163", "type": "HTTP Brute Force", "details": "90 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 01:54:06", "src_ip": "192.0.2.163", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-08 01:54:37", "src_ip": "192.0.2.163", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-08 01:56:17", "src_ip": "192.0.2.163", "type": "HTTP Brute Force", "details": "374 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 01:57:16", "src_ip": "192.0.2.163", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-08 01:57:37", "src_ip": "192.0.2.163", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-08 01:57:38", "src_ip": "192.0.2.163", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-08 02:11:43", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "207 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 02:12:49", "src_ip": "203.0.113.191", "type": "SYN Flood (DoS)", "details": "86 SYN/10sn"}
+{"timestamp": "2026-12-08 02:14:10", "src_ip": "203.0.113.191", "type": "SYN Flood (DoS)", "details": "162 SYN/10sn"}
+{"timestamp": "2026-12-08 02:14:24", "src_ip": "203.0.113.191", "type": "SYN Flood (DoS)", "details": "457 SYN/10sn"}
+{"timestamp": "2026-12-08 02:15:51", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "233 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 02:17:05", "src_ip": "203.0.113.191", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-08 02:17:36", "src_ip": "203.0.113.191", "type": "SYN Flood (DoS)", "details": "330 SYN/10sn"}
+{"timestamp": "2026-12-08 02:18:25", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "241 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 02:19:07", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "336 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 02:20:33", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "324 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 02:21:22", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "119 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 02:21:37", "src_ip": "203.0.113.191", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-08 02:21:45", "src_ip": "203.0.113.42", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-08 02:22:42", "src_ip": "203.0.113.42", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-08 02:23:03", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "62 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 02:23:30", "src_ip": "203.0.113.42", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-08 02:24:13", "src_ip": "203.0.113.42", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-08 02:24:53", "src_ip": "203.0.113.42", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-08 02:25:03", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "316 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 02:25:25", "src_ip": "203.0.113.42", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-08 02:26:27", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "294 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 02:26:59", "src_ip": "203.0.113.42", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-08 02:28:02", "src_ip": "203.0.113.42", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-08 02:28:03", "src_ip": "203.0.113.42", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-08 02:28:13", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "113 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 02:28:29", "src_ip": "203.0.113.191", "type": "SYN Flood (DoS)", "details": "887 SYN/10sn"}
+{"timestamp": "2026-12-08 02:29:30", "src_ip": "203.0.113.191", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-08 02:30:29", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "235 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 02:31:48", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "169 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 02:33:12", "src_ip": "203.0.113.191", "type": "SYN Flood (DoS)", "details": "244 SYN/10sn"}
+{"timestamp": "2026-12-08 02:34:56", "src_ip": "203.0.113.191", "type": "HTTP Brute Force", "details": "278 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 02:35:16", "src_ip": "203.0.113.191", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-08 02:35:17", "src_ip": "203.0.113.191", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-08 07:45:23", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "862 SYN/10sn"}
+{"timestamp": "2026-12-08 07:46:32", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "310 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 07:46:44", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "329 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 07:48:13", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "140 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 07:49:55", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "711 SYN/10sn"}
+{"timestamp": "2026-12-08 07:51:25", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "392 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 07:51:42", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "323 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 07:52:42", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "213 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 07:54:27", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "60 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 07:55:16", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "283 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 07:55:59", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "100 SYN/10sn"}
+{"timestamp": "2026-12-08 07:56:28", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "288 SYN/10sn"}
+{"timestamp": "2026-12-08 07:57:31", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "96 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 07:59:30", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "362 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 07:59:57", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "299 SYN/10sn"}
+{"timestamp": "2026-12-08 08:00:26", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "432 SYN/10sn"}
+{"timestamp": "2026-12-08 08:02:08", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "823 SYN/10sn"}
+{"timestamp": "2026-12-08 08:03:09", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "324 SYN/10sn"}
+{"timestamp": "2026-12-08 08:04:20", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "815 SYN/10sn"}
+{"timestamp": "2026-12-08 08:06:04", "src_ip": "198.51.100.69", "type": "SYN Flood (DoS)", "details": "219 SYN/10sn"}
+{"timestamp": "2026-12-08 08:07:37", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "319 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 08:07:56", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "275 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-08 08:08:51", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "244 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 08:09:54", "src_ip": "198.51.100.69", "type": "HTTP Brute Force", "details": "367 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 08:09:55", "src_ip": "198.51.100.69", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-08 11:47:04", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "282 farkli port"}
+{"timestamp": "2026-12-08 11:48:02", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "313 farkli port"}
+{"timestamp": "2026-12-08 11:50:02", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "392 farkli port"}
+{"timestamp": "2026-12-08 11:51:11", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "924 farkli port"}
+{"timestamp": "2026-12-08 11:51:53", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "434 farkli port"}
+{"timestamp": "2026-12-08 11:52:23", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "1009 farkli port"}
+{"timestamp": "2026-12-08 11:53:35", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "739 farkli port"}
+{"timestamp": "2026-12-08 11:54:57", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "814 farkli port"}
+{"timestamp": "2026-12-08 11:56:03", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "972 farkli port"}
+{"timestamp": "2026-12-08 11:57:06", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "33 farkli port"}
+{"timestamp": "2026-12-08 11:58:57", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "127 farkli port"}
+{"timestamp": "2026-12-08 12:00:24", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "417 farkli port"}
+{"timestamp": "2026-12-08 12:02:02", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "862 farkli port"}
+{"timestamp": "2026-12-08 12:02:40", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "827 farkli port"}
+{"timestamp": "2026-12-08 12:03:37", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "508 farkli port"}
+{"timestamp": "2026-12-08 12:04:04", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "384 farkli port"}
+{"timestamp": "2026-12-08 12:04:54", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "373 farkli port"}
+{"timestamp": "2026-12-08 12:06:05", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "38 farkli port"}
+{"timestamp": "2026-12-08 12:06:29", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "615 farkli port"}
+{"timestamp": "2026-12-08 12:07:43", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "642 farkli port"}
+{"timestamp": "2026-12-08 12:08:03", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "73 farkli port"}
+{"timestamp": "2026-12-08 12:08:32", "src_ip": "203.0.113.107", "type": "Port Tarama", "details": "906 farkli port"}
+{"timestamp": "2026-12-08 16:25:42", "src_ip": "192.0.2.189", "type": "HTTP Brute Force", "details": "95 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-08 16:27:13", "src_ip": "192.0.2.189", "type": "HTTP Brute Force", "details": "302 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-09 01:26:04", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "586 farkli port"}
+{"timestamp": "2026-12-09 01:26:57", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "188 farkli port"}
+{"timestamp": "2026-12-09 01:27:31", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "685 farkli port"}
+{"timestamp": "2026-12-09 01:28:56", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "250 farkli port"}
+{"timestamp": "2026-12-09 01:29:11", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "212 farkli port"}
+{"timestamp": "2026-12-09 01:29:14", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "881 farkli port"}
+{"timestamp": "2026-12-09 01:29:29", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "297 farkli port"}
+{"timestamp": "2026-12-09 01:29:36", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "315 farkli port"}
+{"timestamp": "2026-12-09 01:31:04", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "194 farkli port"}
+{"timestamp": "2026-12-09 01:31:10", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "1019 farkli port"}
+{"timestamp": "2026-12-09 01:31:21", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "542 farkli port"}
+{"timestamp": "2026-12-09 01:32:33", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "335 farkli port"}
+{"timestamp": "2026-12-09 01:33:17", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "852 farkli port"}
+{"timestamp": "2026-12-09 01:33:30", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "874 farkli port"}
+{"timestamp": "2026-12-09 01:34:31", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "924 farkli port"}
+{"timestamp": "2026-12-09 01:34:40", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "764 farkli port"}
+{"timestamp": "2026-12-09 01:35:34", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "696 farkli port"}
+{"timestamp": "2026-12-09 01:36:11", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "431 farkli port"}
+{"timestamp": "2026-12-09 01:36:58", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "132 farkli port"}
+{"timestamp": "2026-12-09 01:37:30", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "504 farkli port"}
+{"timestamp": "2026-12-09 01:37:30", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "180 farkli port"}
+{"timestamp": "2026-12-09 01:38:07", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "427 farkli port"}
+{"timestamp": "2026-12-09 01:38:33", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "548 farkli port"}
+{"timestamp": "2026-12-09 01:39:22", "src_ip": "203.0.113.73", "type": "Port Tarama", "details": "118 farkli port"}
+{"timestamp": "2026-12-09 01:39:25", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "284 farkli port"}
+{"timestamp": "2026-12-09 01:40:26", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "294 farkli port"}
+{"timestamp": "2026-12-09 01:42:06", "src_ip": "192.0.2.138", "type": "Port Tarama", "details": "60 farkli port"}
+{"timestamp": "2026-12-09 04:37:57", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-09 04:39:21", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-09 04:40:13", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-09 04:40:33", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-09 04:42:25", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-09 04:43:38", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-09 04:43:57", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-09 04:45:54", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-09 04:47:04", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-09 04:47:53", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-09 04:49:30", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-09 04:49:56", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-09 04:50:47", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-09 04:52:03", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-09 04:53:19", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-09 04:54:54", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-09 04:55:49", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-09 04:56:45", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-09 04:57:11", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-09 04:57:36", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-09 04:58:40", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-09 05:00:20", "src_ip": "192.0.2.181", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-09 05:00:21", "src_ip": "192.0.2.181", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-09 14:08:50", "src_ip": "203.0.113.184", "type": "HTTP Brute Force", "details": "100 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-09 14:10:37", "src_ip": "203.0.113.184", "type": "HTTP Brute Force", "details": "244 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-09 14:12:02", "src_ip": "203.0.113.184", "type": "HTTP Brute Force", "details": "249 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-09 14:13:12", "src_ip": "203.0.113.184", "type": "HTTP Brute Force", "details": "238 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-09 14:14:27", "src_ip": "203.0.113.184", "type": "HTTP Brute Force", "details": "259 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-09 14:16:19", "src_ip": "203.0.113.184", "type": "HTTP Brute Force", "details": "290 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-09 14:16:33", "src_ip": "203.0.113.184", "type": "HTTP Brute Force", "details": "379 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-09 14:17:34", "src_ip": "203.0.113.184", "type": "HTTP Brute Force", "details": "131 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-09 18:16:23", "src_ip": "203.0.113.235", "type": "SYN Flood (DoS)", "details": "727 SYN/10sn"}
+{"timestamp": "2026-12-09 18:17:40", "src_ip": "203.0.113.235", "type": "SYN Flood (DoS)", "details": "459 SYN/10sn"}
+{"timestamp": "2026-12-09 18:19:28", "src_ip": "203.0.113.235", "type": "Port Tarama", "details": "403 farkli port"}
+{"timestamp": "2026-12-09 18:19:41", "src_ip": "203.0.113.235", "type": "SYN Flood (DoS)", "details": "455 SYN/10sn"}
+{"timestamp": "2026-12-09 18:20:53", "src_ip": "203.0.113.235", "type": "Port Tarama", "details": "725 farkli port"}
+{"timestamp": "2026-12-09 18:21:49", "src_ip": "203.0.113.235", "type": "SYN Flood (DoS)", "details": "78 SYN/10sn"}
+{"timestamp": "2026-12-09 18:23:22", "src_ip": "203.0.113.235", "type": "Port Tarama", "details": "372 farkli port"}
+{"timestamp": "2026-12-09 18:23:46", "src_ip": "203.0.113.235", "type": "SYN Flood (DoS)", "details": "104 SYN/10sn"}
+{"timestamp": "2026-12-09 18:25:19", "src_ip": "203.0.113.235", "type": "SYN Flood (DoS)", "details": "301 SYN/10sn"}
+{"timestamp": "2026-12-09 18:26:52", "src_ip": "203.0.113.235", "type": "SYN Flood (DoS)", "details": "355 SYN/10sn"}
+{"timestamp": "2026-12-09 18:27:14", "src_ip": "203.0.113.235", "type": "SYN Flood (DoS)", "details": "505 SYN/10sn"}
+{"timestamp": "2026-12-09 23:25:34", "src_ip": "198.51.100.28", "type": "Port Tarama", "details": "86 farkli port"}
+{"timestamp": "2026-12-09 23:27:17", "src_ip": "198.51.100.28", "type": "Port Tarama", "details": "578 farkli port"}
+{"timestamp": "2026-12-09 23:28:52", "src_ip": "198.51.100.28", "type": "Port Tarama", "details": "155 farkli port"}
+{"timestamp": "2026-12-09 23:29:46", "src_ip": "198.51.100.28", "type": "Port Tarama", "details": "268 farkli port"}
+{"timestamp": "2026-12-09 23:30:34", "src_ip": "198.51.100.28", "type": "Port Tarama", "details": "81 farkli port"}
+{"timestamp": "2026-12-09 23:31:49", "src_ip": "198.51.100.28", "type": "Port Tarama", "details": "212 farkli port"}
+{"timestamp": "2026-12-09 23:32:44", "src_ip": "198.51.100.28", "type": "Port Tarama", "details": "518 farkli port"}
+{"timestamp": "2026-12-10 02:19:22", "src_ip": "192.0.2.89", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-10 02:21:17", "src_ip": "192.0.2.89", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-10 02:23:05", "src_ip": "192.0.2.89", "type": "SYN Flood (DoS)", "details": "352 SYN/10sn"}
+{"timestamp": "2026-12-10 02:24:18", "src_ip": "192.0.2.89", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-10 02:24:57", "src_ip": "192.0.2.89", "type": "Port Tarama", "details": "432 farkli port"}
+{"timestamp": "2026-12-10 02:25:22", "src_ip": "192.0.2.89", "type": "Port Tarama", "details": "883 farkli port"}
+{"timestamp": "2026-12-10 02:26:56", "src_ip": "192.0.2.89", "type": "SYN Flood (DoS)", "details": "713 SYN/10sn"}
+{"timestamp": "2026-12-10 02:28:29", "src_ip": "192.0.2.89", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-10 02:29:09", "src_ip": "192.0.2.89", "type": "Port Tarama", "details": "159 farkli port"}
+{"timestamp": "2026-12-10 02:30:22", "src_ip": "192.0.2.89", "type": "Port Tarama", "details": "231 farkli port"}
+{"timestamp": "2026-12-10 02:30:23", "src_ip": "192.0.2.89", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-10 02:49:59", "src_ip": "203.0.113.55", "type": "Port Tarama", "details": "93 farkli port"}
+{"timestamp": "2026-12-10 02:51:56", "src_ip": "203.0.113.55", "type": "Port Tarama", "details": "37 farkli port"}
+{"timestamp": "2026-12-10 02:53:13", "src_ip": "203.0.113.55", "type": "SYN Flood (DoS)", "details": "281 SYN/10sn"}
+{"timestamp": "2026-12-10 02:54:33", "src_ip": "203.0.113.55", "type": "SYN Flood (DoS)", "details": "210 SYN/10sn"}
+{"timestamp": "2026-12-10 02:56:11", "src_ip": "203.0.113.55", "type": "SYN Flood (DoS)", "details": "324 SYN/10sn"}
+{"timestamp": "2026-12-10 02:57:39", "src_ip": "203.0.113.55", "type": "SYN Flood (DoS)", "details": "702 SYN/10sn"}
+{"timestamp": "2026-12-10 02:57:50", "src_ip": "203.0.113.55", "type": "SYN Flood (DoS)", "details": "738 SYN/10sn"}
+{"timestamp": "2026-12-10 02:57:51", "src_ip": "203.0.113.55", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-10 04:13:52", "src_ip": "203.0.113.47", "type": "Port Tarama", "details": "1001 farkli port"}
+{"timestamp": "2026-12-10 04:14:09", "src_ip": "203.0.113.47", "type": "HTTP Brute Force", "details": "379 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 04:14:52", "src_ip": "203.0.113.47", "type": "SYN Flood (DoS)", "details": "774 SYN/10sn"}
+{"timestamp": "2026-12-10 04:16:28", "src_ip": "203.0.113.47", "type": "HTTP Brute Force", "details": "72 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 04:17:35", "src_ip": "203.0.113.47", "type": "Port Tarama", "details": "359 farkli port"}
+{"timestamp": "2026-12-10 04:18:28", "src_ip": "203.0.113.47", "type": "SYN Flood (DoS)", "details": "551 SYN/10sn"}
+{"timestamp": "2026-12-10 04:18:49", "src_ip": "203.0.113.47", "type": "SYN Flood (DoS)", "details": "617 SYN/10sn"}
+{"timestamp": "2026-12-10 04:20:10", "src_ip": "203.0.113.47", "type": "Port Tarama", "details": "124 farkli port"}
+{"timestamp": "2026-12-10 04:21:25", "src_ip": "198.51.100.188", "type": "HTTP Brute Force", "details": "325 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 04:21:54", "src_ip": "203.0.113.47", "type": "SYN Flood (DoS)", "details": "519 SYN/10sn"}
+{"timestamp": "2026-12-10 04:22:14", "src_ip": "203.0.113.47", "type": "HTTP Brute Force", "details": "272 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 04:22:45", "src_ip": "198.51.100.188", "type": "HTTP Brute Force", "details": "388 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 04:23:04", "src_ip": "203.0.113.47", "type": "Port Tarama", "details": "421 farkli port"}
+{"timestamp": "2026-12-10 04:23:33", "src_ip": "198.51.100.188", "type": "HTTP Brute Force", "details": "371 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 04:23:54", "src_ip": "203.0.113.47", "type": "Port Tarama", "details": "68 farkli port"}
+{"timestamp": "2026-12-10 04:23:55", "src_ip": "203.0.113.47", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-10 04:24:52", "src_ip": "198.51.100.188", "type": "HTTP Brute Force", "details": "232 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 04:25:26", "src_ip": "198.51.100.188", "type": "HTTP Brute Force", "details": "317 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 04:25:52", "src_ip": "198.51.100.188", "type": "HTTP Brute Force", "details": "292 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 04:27:49", "src_ip": "198.51.100.188", "type": "HTTP Brute Force", "details": "294 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 07:36:00", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "742 farkli port"}
+{"timestamp": "2026-12-10 07:36:39", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "733 farkli port"}
+{"timestamp": "2026-12-10 07:37:53", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "822 farkli port"}
+{"timestamp": "2026-12-10 07:38:20", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "76 farkli port"}
+{"timestamp": "2026-12-10 07:39:49", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "467 farkli port"}
+{"timestamp": "2026-12-10 07:40:48", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "927 farkli port"}
+{"timestamp": "2026-12-10 07:42:12", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "640 farkli port"}
+{"timestamp": "2026-12-10 07:43:50", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "710 farkli port"}
+{"timestamp": "2026-12-10 07:45:08", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "136 farkli port"}
+{"timestamp": "2026-12-10 07:46:44", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "460 farkli port"}
+{"timestamp": "2026-12-10 07:48:43", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "833 farkli port"}
+{"timestamp": "2026-12-10 07:49:00", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "1009 farkli port"}
+{"timestamp": "2026-12-10 07:50:08", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "283 farkli port"}
+{"timestamp": "2026-12-10 07:51:12", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "168 farkli port"}
+{"timestamp": "2026-12-10 07:52:07", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "820 farkli port"}
+{"timestamp": "2026-12-10 07:52:26", "src_ip": "192.0.2.24", "type": "Port Tarama", "details": "137 farkli port"}
+{"timestamp": "2026-12-10 07:52:27", "src_ip": "192.0.2.24", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-10 14:09:28", "src_ip": "192.0.2.193", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-10 14:10:05", "src_ip": "192.0.2.193", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-10 14:11:33", "src_ip": "192.0.2.193", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-10 14:11:34", "src_ip": "192.0.2.193", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-10 16:46:45", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "263 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:47:33", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "368 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 16:48:27", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "53 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:49:42", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "203 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:49:58", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "148 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 16:51:18", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "344 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:51:40", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "209 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:52:06", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "236 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:52:26", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "340 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:54:19", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "396 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 16:55:42", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "177 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 16:56:59", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "250 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:58:17", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "393 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 16:58:56", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "303 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 17:00:13", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "162 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 17:00:33", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "314 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 17:01:19", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "159 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 17:02:42", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "111 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 17:03:03", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "326 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-10 17:04:17", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "230 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 17:06:04", "src_ip": "198.51.100.11", "type": "HTTP Brute Force", "details": "73 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-10 18:05:52", "src_ip": "203.0.113.29", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-10 18:06:17", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "229 farkli port"}
+{"timestamp": "2026-12-10 18:07:01", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "685 farkli port"}
+{"timestamp": "2026-12-10 18:08:19", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "752 farkli port"}
+{"timestamp": "2026-12-10 18:09:15", "src_ip": "203.0.113.29", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-10 18:09:55", "src_ip": "203.0.113.29", "type": "SYN Flood (DoS)", "details": "466 SYN/10sn"}
+{"timestamp": "2026-12-10 18:11:22", "src_ip": "203.0.113.29", "type": "SYN Flood (DoS)", "details": "198 SYN/10sn"}
+{"timestamp": "2026-12-10 18:12:20", "src_ip": "203.0.113.29", "type": "SYN Flood (DoS)", "details": "542 SYN/10sn"}
+{"timestamp": "2026-12-10 18:12:52", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "740 farkli port"}
+{"timestamp": "2026-12-10 18:14:45", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "693 farkli port"}
+{"timestamp": "2026-12-10 18:16:16", "src_ip": "203.0.113.29", "type": "SYN Flood (DoS)", "details": "621 SYN/10sn"}
+{"timestamp": "2026-12-10 18:16:58", "src_ip": "203.0.113.29", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-10 18:17:17", "src_ip": "203.0.113.29", "type": "SYN Flood (DoS)", "details": "533 SYN/10sn"}
+{"timestamp": "2026-12-10 18:17:53", "src_ip": "203.0.113.29", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-10 18:19:23", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "653 farkli port"}
+{"timestamp": "2026-12-10 18:19:50", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "781 farkli port"}
+{"timestamp": "2026-12-10 18:20:48", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "550 farkli port"}
+{"timestamp": "2026-12-10 18:21:22", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "513 farkli port"}
+{"timestamp": "2026-12-10 18:22:01", "src_ip": "203.0.113.29", "type": "Port Tarama", "details": "1014 farkli port"}
+{"timestamp": "2026-12-10 18:22:23", "src_ip": "203.0.113.29", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-10 18:23:44", "src_ip": "203.0.113.29", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-11 01:12:00", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "871 SYN/10sn"}
+{"timestamp": "2026-12-11 01:13:43", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "451 SYN/10sn"}
+{"timestamp": "2026-12-11 01:14:58", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "435 SYN/10sn"}
+{"timestamp": "2026-12-11 01:15:30", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "74 SYN/10sn"}
+{"timestamp": "2026-12-11 01:16:35", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "818 SYN/10sn"}
+{"timestamp": "2026-12-11 01:16:57", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "687 SYN/10sn"}
+{"timestamp": "2026-12-11 01:17:33", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "521 SYN/10sn"}
+{"timestamp": "2026-12-11 01:18:22", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "410 SYN/10sn"}
+{"timestamp": "2026-12-11 01:19:38", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "703 SYN/10sn"}
+{"timestamp": "2026-12-11 01:19:53", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "721 SYN/10sn"}
+{"timestamp": "2026-12-11 01:21:42", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "888 SYN/10sn"}
+{"timestamp": "2026-12-11 01:22:13", "src_ip": "198.51.100.178", "type": "SYN Flood (DoS)", "details": "711 SYN/10sn"}
+{"timestamp": "2026-12-11 01:22:14", "src_ip": "198.51.100.178", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-11 08:24:53", "src_ip": "198.51.100.75", "type": "Port Tarama", "details": "835 farkli port"}
+{"timestamp": "2026-12-11 08:25:39", "src_ip": "198.51.100.75", "type": "Port Tarama", "details": "413 farkli port"}
+{"timestamp": "2026-12-11 08:26:17", "src_ip": "198.51.100.75", "type": "Port Tarama", "details": "943 farkli port"}
+{"timestamp": "2026-12-11 08:27:36", "src_ip": "198.51.100.75", "type": "Port Tarama", "details": "824 farkli port"}
+{"timestamp": "2026-12-11 08:28:22", "src_ip": "198.51.100.75", "type": "Port Tarama", "details": "158 farkli port"}
+{"timestamp": "2026-12-11 10:18:52", "src_ip": "192.168.1.57", "type": "ARP Sahteciligi (MITM)", "details": "MAC: a4:5e:60:11:22:33 --> 00:0c:29:ab:cd:ef"}
+{"timestamp": "2026-12-11 10:37:09", "src_ip": "192.168.1.57", "type": "DNS Tuneli", "details": "Kucuk: 3ad4c053db8de0cd7800fe91aece6286a53b3965.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 11:03:54", "src_ip": "192.168.1.57", "type": "DNS Tuneli", "details": "Kucuk: 61d6edb0b03c8c27428e8db15e01e64be5ba2b1f.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 11:31:03", "src_ip": "192.168.1.57", "type": "DNS Tuneli", "details": "Kucuk: 8afd875b3264e5499b8aa2eda97eaa1f4d5a03a0.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 11:42:36", "src_ip": "192.168.1.57", "type": "DNS Tuneli", "details": "Kucuk: b217c211bd76a3791dfba36f95f8982b7bfb7f67.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 12:00:07", "src_ip": "192.168.1.57", "type": "DNS Tuneli", "details": "Kucuk: 040f7876a4099dd6becefb2c667c80ce417fcb88.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 12:29:54", "src_ip": "192.168.1.57", "type": "DNS Tuneli", "details": "Kucuk: ac6c15237362105cafd9537cc5b9946d58b8a1ca.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 15:54:41", "src_ip": "192.168.1.23", "type": "ARP Sahteciligi (MITM)", "details": "MAC: a4:5e:60:11:22:33 --> 00:0c:29:ab:cd:ef"}
+{"timestamp": "2026-12-11 15:58:43", "src_ip": "192.168.1.23", "type": "DNS Tuneli", "details": "Kucuk: 90530fff6a33e0f2ed31dabbdb02d4b28a6165ec.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 16:28:40", "src_ip": "192.168.1.23", "type": "DNS Tuneli", "details": "Kucuk: cb020576184a5980100b94baae5678d151970e67.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 16:44:21", "src_ip": "192.168.1.23", "type": "DNS Tuneli", "details": "Kucuk: 27ef100b7b0f5e43d201232bdaf5dc86a2d1fb89.exfil.example.invalid..."}
+{"timestamp": "2026-12-11 22:03:51", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "177 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-11 22:04:31", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "145 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-11 22:06:17", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "259 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-11 22:07:39", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "76 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:08:52", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "130 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-11 22:09:45", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "286 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:09:56", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "240 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-11 22:10:31", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "57 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-11 22:12:19", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "51 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:13:09", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "193 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:14:15", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "393 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-11 22:16:06", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "169 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:17:36", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "335 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:19:04", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "301 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:20:46", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "273 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:21:12", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "228 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-11 22:22:46", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "368 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:23:27", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "305 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:25:05", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "267 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:26:09", "src_ip": "192.0.2.14", "type": "HTTP Brute Force", "details": "320 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-11 22:26:10", "src_ip": "192.0.2.14", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-12 00:51:35", "src_ip": "192.0.2.51", "type": "SYN Flood (DoS)", "details": "599 SYN/10sn"}
+{"timestamp": "2026-12-12 00:52:44", "src_ip": "192.0.2.51", "type": "HTTP Brute Force", "details": "117 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-12 00:54:26", "src_ip": "192.0.2.51", "type": "HTTP Brute Force", "details": "124 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-12 00:56:24", "src_ip": "192.0.2.51", "type": "SYN Flood (DoS)", "details": "407 SYN/10sn"}
+{"timestamp": "2026-12-12 00:58:01", "src_ip": "192.0.2.51", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-12 00:58:14", "src_ip": "192.0.2.51", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-12 00:59:23", "src_ip": "192.0.2.51", "type": "HTTP Brute Force", "details": "82 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-12 00:59:34", "src_ip": "192.0.2.51", "type": "SYN Flood (DoS)", "details": "155 SYN/10sn"}
+{"timestamp": "2026-12-12 01:00:22", "src_ip": "192.0.2.51", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-12 01:02:03", "src_ip": "192.0.2.51", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-12 01:02:50", "src_ip": "192.0.2.51", "type": "SYN Flood (DoS)", "details": "470 SYN/10sn"}
+{"timestamp": "2026-12-12 01:03:50", "src_ip": "192.0.2.51", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-12 01:04:02", "src_ip": "192.0.2.51", "type": "HTTP Brute Force", "details": "198 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-12 01:04:24", "src_ip": "192.0.2.51", "type": "SYN Flood (DoS)", "details": "754 SYN/10sn"}
+{"timestamp": "2026-12-12 01:04:25", "src_ip": "192.0.2.51", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-12 01:24:21", "src_ip": "203.0.113.192", "type": "SYN Flood (DoS)", "details": "362 SYN/10sn"}
+{"timestamp": "2026-12-12 01:24:58", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "545 farkli port"}
+{"timestamp": "2026-12-12 01:26:16", "src_ip": "203.0.113.192", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-12 01:28:05", "src_ip": "203.0.113.192", "type": "SYN Flood (DoS)", "details": "816 SYN/10sn"}
+{"timestamp": "2026-12-12 01:28:25", "src_ip": "203.0.113.192", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-12 01:30:22", "src_ip": "203.0.113.192", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-12 01:31:59", "src_ip": "203.0.113.192", "type": "SYN Flood (DoS)", "details": "308 SYN/10sn"}
+{"timestamp": "2026-12-12 01:33:32", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "389 farkli port"}
+{"timestamp": "2026-12-12 01:35:31", "src_ip": "203.0.113.192", "type": "SYN Flood (DoS)", "details": "881 SYN/10sn"}
+{"timestamp": "2026-12-12 01:36:34", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "722 farkli port"}
+{"timestamp": "2026-12-12 01:38:24", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "627 farkli port"}
+{"timestamp": "2026-12-12 01:38:53", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "985 farkli port"}
+{"timestamp": "2026-12-12 01:39:58", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "339 farkli port"}
+{"timestamp": "2026-12-12 01:40:20", "src_ip": "203.0.113.192", "type": "SYN Flood (DoS)", "details": "836 SYN/10sn"}
+{"timestamp": "2026-12-12 01:42:07", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "113 farkli port"}
+{"timestamp": "2026-12-12 01:42:29", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "224 farkli port"}
+{"timestamp": "2026-12-12 01:43:25", "src_ip": "203.0.113.192", "type": "SYN Flood (DoS)", "details": "282 SYN/10sn"}
+{"timestamp": "2026-12-12 01:45:03", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "524 farkli port"}
+{"timestamp": "2026-12-12 01:45:14", "src_ip": "203.0.113.192", "type": "Port Tarama", "details": "686 farkli port"}
+{"timestamp": "2026-12-12 01:47:06", "src_ip": "203.0.113.192", "type": "SYN Flood (DoS)", "details": "395 SYN/10sn"}
+{"timestamp": "2026-12-12 01:47:07", "src_ip": "203.0.113.192", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-12 03:00:16", "src_ip": "203.0.113.96", "type": "Port Tarama", "details": "676 farkli port"}
+{"timestamp": "2026-12-12 03:01:30", "src_ip": "203.0.113.96", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-12 03:03:24", "src_ip": "203.0.113.96", "type": "Port Tarama", "details": "265 farkli port"}
+{"timestamp": "2026-12-12 03:05:06", "src_ip": "203.0.113.96", "type": "Port Tarama", "details": "791 farkli port"}
+{"timestamp": "2026-12-12 03:06:35", "src_ip": "203.0.113.96", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-12 03:06:46", "src_ip": "203.0.113.96", "type": "Port Tarama", "details": "107 farkli port"}
+{"timestamp": "2026-12-12 03:08:32", "src_ip": "203.0.113.96", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-12 03:09:11", "src_ip": "203.0.113.96", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-12 03:09:36", "src_ip": "203.0.113.96", "type": "Port Tarama", "details": "193 farkli port"}
+{"timestamp": "2026-12-12 03:11:27", "src_ip": "203.0.113.96", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-12 03:12:24", "src_ip": "203.0.113.96", "type": "Port Tarama", "details": "23 farkli port"}
+{"timestamp": "2026-12-12 03:13:10", "src_ip": "203.0.113.96", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-12 03:14:57", "src_ip": "203.0.113.96", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-12 03:15:58", "src_ip": "203.0.113.96", "type": "Port Tarama", "details": "427 farkli port"}
+{"timestamp": "2026-12-12 03:16:49", "src_ip": "203.0.113.96", "type": "Port Tarama", "details": "227 farkli port"}
+{"timestamp": "2026-12-12 03:18:46", "src_ip": "203.0.113.96", "type": "Zararli Payload", "details": "Imza: cmd.exe"}
+{"timestamp": "2026-12-12 03:18:47", "src_ip": "203.0.113.96", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-12 03:46:48", "src_ip": "198.51.100.247", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-12 03:48:34", "src_ip": "198.51.100.247", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-12 03:48:35", "src_ip": "198.51.100.247", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-12 19:37:12", "src_ip": "192.0.2.252", "type": "HTTP Brute Force", "details": "311 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-12 19:37:33", "src_ip": "192.0.2.252", "type": "HTTP Brute Force", "details": "244 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-12 19:39:15", "src_ip": "192.0.2.252", "type": "HTTP Brute Force", "details": "214 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-12 19:40:14", "src_ip": "192.0.2.252", "type": "HTTP Brute Force", "details": "137 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-12 19:41:32", "src_ip": "192.0.2.252", "type": "HTTP Brute Force", "details": "123 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-12 19:43:14", "src_ip": "192.0.2.252", "type": "HTTP Brute Force", "details": "314 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-12 19:43:41", "src_ip": "192.0.2.252", "type": "HTTP Brute Force", "details": "93 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-12 19:44:33", "src_ip": "192.0.2.252", "type": "HTTP Brute Force", "details": "298 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-12 23:20:53", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "625 SYN/10sn"}
+{"timestamp": "2026-12-12 23:22:27", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "363 SYN/10sn"}
+{"timestamp": "2026-12-12 23:22:37", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "666 SYN/10sn"}
+{"timestamp": "2026-12-12 23:22:51", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "514 SYN/10sn"}
+{"timestamp": "2026-12-12 23:24:13", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "596 SYN/10sn"}
+{"timestamp": "2026-12-12 23:26:06", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "231 SYN/10sn"}
+{"timestamp": "2026-12-12 23:27:45", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "99 SYN/10sn"}
+{"timestamp": "2026-12-12 23:28:16", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "107 SYN/10sn"}
+{"timestamp": "2026-12-12 23:29:40", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "732 SYN/10sn"}
+{"timestamp": "2026-12-12 23:29:55", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "309 SYN/10sn"}
+{"timestamp": "2026-12-12 23:31:45", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "694 SYN/10sn"}
+{"timestamp": "2026-12-12 23:33:26", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "679 SYN/10sn"}
+{"timestamp": "2026-12-12 23:34:46", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "348 SYN/10sn"}
+{"timestamp": "2026-12-12 23:35:15", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "553 SYN/10sn"}
+{"timestamp": "2026-12-12 23:36:20", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "60 SYN/10sn"}
+{"timestamp": "2026-12-12 23:37:04", "src_ip": "203.0.113.150", "type": "SYN Flood (DoS)", "details": "157 SYN/10sn"}
+{"timestamp": "2026-12-12 23:37:05", "src_ip": "203.0.113.150", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-13 08:32:37", "src_ip": "192.168.1.104", "type": "ARP Sahteciligi (MITM)", "details": "MAC: a4:5e:60:11:22:33 --> 00:0c:29:ab:cd:ef"}
+{"timestamp": "2026-12-13 08:58:23", "src_ip": "192.168.1.104", "type": "DNS Tuneli", "details": "Kucuk: 799af2e73d46e81099ea674321b54e6edc3d84e9.exfil.example.invalid..."}
+{"timestamp": "2026-12-13 09:09:52", "src_ip": "192.168.1.104", "type": "DNS Tuneli", "details": "Kucuk: 2e6d7296cd996c816665b93a8d69af101b31c344.exfil.example.invalid..."}
+{"timestamp": "2026-12-13 09:16:40", "src_ip": "192.168.1.104", "type": "DNS Tuneli", "details": "Kucuk: 326f810ef63f3e98e33ebaeca46929988b40b3f7.exfil.example.invalid..."}
+{"timestamp": "2026-12-13 14:57:28", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "153 SYN/10sn"}
+{"timestamp": "2026-12-13 14:58:59", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "771 SYN/10sn"}
+{"timestamp": "2026-12-13 14:59:35", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "280 SYN/10sn"}
+{"timestamp": "2026-12-13 15:00:00", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "733 SYN/10sn"}
+{"timestamp": "2026-12-13 15:00:28", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "777 SYN/10sn"}
+{"timestamp": "2026-12-13 15:01:11", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "755 SYN/10sn"}
+{"timestamp": "2026-12-13 15:02:15", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "377 SYN/10sn"}
+{"timestamp": "2026-12-13 15:02:48", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "769 SYN/10sn"}
+{"timestamp": "2026-12-13 15:04:31", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "89 SYN/10sn"}
+{"timestamp": "2026-12-13 15:06:08", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "537 SYN/10sn"}
+{"timestamp": "2026-12-13 15:07:36", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "227 SYN/10sn"}
+{"timestamp": "2026-12-13 15:07:55", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "276 SYN/10sn"}
+{"timestamp": "2026-12-13 15:09:51", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "307 SYN/10sn"}
+{"timestamp": "2026-12-13 15:10:35", "src_ip": "192.0.2.43", "type": "SYN Flood (DoS)", "details": "242 SYN/10sn"}
+{"timestamp": "2026-12-13 15:10:36", "src_ip": "192.0.2.43", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-13 23:17:29", "src_ip": "198.51.100.113", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-13 23:17:41", "src_ip": "198.51.100.113", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-13 23:17:42", "src_ip": "198.51.100.113", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-14 00:11:26", "src_ip": "203.0.113.57", "type": "SYN Flood (DoS)", "details": "259 SYN/10sn"}
+{"timestamp": "2026-12-14 00:12:16", "src_ip": "203.0.113.57", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-14 00:14:01", "src_ip": "203.0.113.57", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-14 00:14:22", "src_ip": "203.0.113.57", "type": "HTTP Brute Force", "details": "264 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 00:14:36", "src_ip": "203.0.113.57", "type": "Zararli Payload", "details": "Imza: /etc/passwd"}
+{"timestamp": "2026-12-14 00:15:55", "src_ip": "203.0.113.57", "type": "HTTP Brute Force", "details": "177 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 00:17:28", "src_ip": "203.0.113.57", "type": "SYN Flood (DoS)", "details": "278 SYN/10sn"}
+{"timestamp": "2026-12-14 00:17:41", "src_ip": "203.0.113.57", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-14 00:19:07", "src_ip": "203.0.113.57", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-14 00:19:48", "src_ip": "203.0.113.57", "type": "SYN Flood (DoS)", "details": "209 SYN/10sn"}
+{"timestamp": "2026-12-14 00:20:51", "src_ip": "203.0.113.57", "type": "Zararli Payload", "details": "Imza: wget http"}
+{"timestamp": "2026-12-14 00:22:22", "src_ip": "203.0.113.57", "type": "HTTP Brute Force", "details": "326 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 00:23:00", "src_ip": "203.0.113.57", "type": "HTTP Brute Force", "details": "362 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 00:23:36", "src_ip": "203.0.113.57", "type": "Zararli Payload", "details": "Imza: /bin/bash"}
+{"timestamp": "2026-12-14 00:23:59", "src_ip": "203.0.113.57", "type": "Zararli Payload", "details": "Imza: nc -e"}
+{"timestamp": "2026-12-14 00:24:15", "src_ip": "203.0.113.57", "type": "SYN Flood (DoS)", "details": "774 SYN/10sn"}
+{"timestamp": "2026-12-14 00:25:04", "src_ip": "203.0.113.57", "type": "HTTP Brute Force", "details": "283 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 00:25:26", "src_ip": "203.0.113.57", "type": "HTTP Brute Force", "details": "264 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 00:25:38", "src_ip": "203.0.113.57", "type": "HTTP Brute Force", "details": "267 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 00:25:39", "src_ip": "203.0.113.57", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-14 03:47:58", "src_ip": "198.51.100.143", "type": "HTTP Brute Force", "details": "188 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 03:48:10", "src_ip": "198.51.100.143", "type": "HTTP Brute Force", "details": "89 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 03:48:34", "src_ip": "198.51.100.143", "type": "HTTP Brute Force", "details": "205 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 03:49:20", "src_ip": "198.51.100.143", "type": "HTTP Brute Force", "details": "216 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 03:50:59", "src_ip": "198.51.100.143", "type": "Zararli Payload", "details": "Imza: powershell"}
+{"timestamp": "2026-12-14 03:52:01", "src_ip": "198.51.100.143", "type": "Zararli Payload", "details": "Imza: base64 -d"}
+{"timestamp": "2026-12-14 03:53:56", "src_ip": "198.51.100.143", "type": "Port Tarama", "details": "786 farkli port"}
+{"timestamp": "2026-12-14 03:54:11", "src_ip": "198.51.100.143", "type": "HTTP Brute Force", "details": "134 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 03:54:12", "src_ip": "198.51.100.143", "type": "IPS_BAN", "details": "Firewall rule added"}
+{"timestamp": "2026-12-14 08:53:41", "src_ip": "192.0.2.44", "type": "SYN Flood (DoS)", "details": "128 SYN/10sn"}
+{"timestamp": "2026-12-14 08:54:03", "src_ip": "192.0.2.44", "type": "SYN Flood (DoS)", "details": "768 SYN/10sn"}
+{"timestamp": "2026-12-14 08:55:19", "src_ip": "192.0.2.44", "type": "SYN Flood (DoS)", "details": "101 SYN/10sn"}
+{"timestamp": "2026-12-14 08:56:12", "src_ip": "192.0.2.44", "type": "SYN Flood (DoS)", "details": "666 SYN/10sn"}
+{"timestamp": "2026-12-14 08:57:49", "src_ip": "192.0.2.44", "type": "SYN Flood (DoS)", "details": "401 SYN/10sn"}
+{"timestamp": "2026-12-14 08:58:42", "src_ip": "192.0.2.44", "type": "SYN Flood (DoS)", "details": "778 SYN/10sn"}
+{"timestamp": "2026-12-14 08:59:22", "src_ip": "192.0.2.44", "type": "SYN Flood (DoS)", "details": "75 SYN/10sn"}
+{"timestamp": "2026-12-14 17:16:58", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "274 SYN/10sn"}
+{"timestamp": "2026-12-14 17:18:11", "src_ip": "192.0.2.65", "type": "Port Tarama", "details": "770 farkli port"}
+{"timestamp": "2026-12-14 17:19:38", "src_ip": "192.0.2.65", "type": "HTTP Brute Force", "details": "356 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 17:21:05", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "647 SYN/10sn"}
+{"timestamp": "2026-12-14 17:21:36", "src_ip": "192.0.2.65", "type": "HTTP Brute Force", "details": "53 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 17:23:30", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "696 SYN/10sn"}
+{"timestamp": "2026-12-14 17:23:44", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "122 SYN/10sn"}
+{"timestamp": "2026-12-14 17:25:03", "src_ip": "192.0.2.65", "type": "HTTP Brute Force", "details": "322 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 17:25:58", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "255 SYN/10sn"}
+{"timestamp": "2026-12-14 17:27:24", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "639 SYN/10sn"}
+{"timestamp": "2026-12-14 17:28:52", "src_ip": "192.0.2.65", "type": "Port Tarama", "details": "386 farkli port"}
+{"timestamp": "2026-12-14 17:30:22", "src_ip": "192.0.2.65", "type": "HTTP Brute Force", "details": "237 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 17:31:41", "src_ip": "192.0.2.65", "type": "HTTP Brute Force", "details": "82 HTTP istek/10sn port:80"}
+{"timestamp": "2026-12-14 17:32:53", "src_ip": "192.0.2.65", "type": "Port Tarama", "details": "397 farkli port"}
+{"timestamp": "2026-12-14 17:33:29", "src_ip": "192.0.2.65", "type": "HTTP Brute Force", "details": "384 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 17:34:49", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "60 SYN/10sn"}
+{"timestamp": "2026-12-14 17:36:17", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "225 SYN/10sn"}
+{"timestamp": "2026-12-14 17:37:45", "src_ip": "192.0.2.65", "type": "Port Tarama", "details": "561 farkli port"}
+{"timestamp": "2026-12-14 17:39:41", "src_ip": "192.0.2.65", "type": "HTTP Brute Force", "details": "264 HTTP istek/10sn port:443"}
+{"timestamp": "2026-12-14 17:41:23", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "176 SYN/10sn"}
+{"timestamp": "2026-12-14 17:43:18", "src_ip": "192.0.2.65", "type": "SYN Flood (DoS)", "details": "508 SYN/10sn"}
+{"timestamp": "2026-12-14 17:44:40", "src_ip": "192.0.2.65", "type": "Port Tarama", "details": "611 farkli port"}
+{"timestamp": "2026-12-14 17:45:13", "src_ip": "192.0.2.65", "type": "Port Tarama", "details": "205 farkli port"}
+{"timestamp": "2026-12-14 17:45:53", "src_ip": "192.0.2.65", "type": "Port Tarama", "details": "652 farkli port"}
+{not valid json
