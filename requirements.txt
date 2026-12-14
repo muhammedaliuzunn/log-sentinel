@@ -1,0 +1,5 @@
+pandas>=2.2
+plotly>=5.24
+streamlit>=1.40
+geoip2>=4.8
+pycountry>=24.6
