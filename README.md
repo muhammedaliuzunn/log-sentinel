@@ -17,9 +17,24 @@ interactive dark-mode dashboard.
 ![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=39FF14)
 ![License](https://img.shields.io/badge/license-MIT-0d1117?style=flat-square)
 
-<img src="docs/overview.jpg" alt="Overview" width="100%"/>
+<img src="docs/console.jpg" alt="Security console" width="100%"/>
 
 </div>
+
+## Two ways to use it
+
+| | **Security console** (`server.py` + `web/`) | **Analyst workbench** (`app.py`, Streamlit) |
+|---|---|---|
+| For | the team watching a company network | one analyst digging into log files |
+| Data | live: re-reads the log files whenever they change | files uploaded in the browser |
+| Look | high-performance HMI: quiet grey, colour only for exceptions | charts, map, raw data explorer |
+| Needs | Python standard library + pandas | Streamlit, Plotly |
+
+The console follows **high-performance HMI** practice from industrial control rooms: every value is shown
+next to its normal range (the previous days), and only real problems get colour, a shape marker and a
+label. Confirmed incidents are **P1** (▲), values above their range are **P2** (◆).
+
+<img src="docs/console-detail.jpg" alt="Threat sources and detail panel" width="100%"/>
 
 ## Features
 
@@ -57,8 +72,48 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Open http://localhost:8501. The app starts with bundled sample data. Switch to **Upload my logs**
-in the sidebar to analyse your own files.
+**Security console** (sample data):
+
+```bash
+python server.py            # http://127.0.0.1:8080
+```
+
+**Analyst workbench**:
+
+```bash
+streamlit run app.py        # http://localhost:8501
+```
+
+Both start with bundled sample data. A static report can also be built from the command line:
+`python -m sentinel.report --auth auth.log --access access.log --alerts alerts.json -o report.json`.
+
+## Deploying for a company network
+
+```
+  ┌───────────────────────┐        alerts.json         ┌──────────────────────────┐
+  │ threat-hunter (sensor)│ ─────────────────────────▶ │                          │
+  │ mirror/SPAN port, IDS │                            │  log-sentinel server.py  │ ──▶ browser console
+  └───────────────────────┘                            │  re-reads files on change│     (SOC / IT team)
+  ┌───────────────────────┐   auth.log, access.log     │                          │
+  │ Linux & web servers   │ ─────────────────────────▶ │                          │
+  └───────────────────────┘   (rsyslog / shared dir)   └──────────────────────────┘
+```
+
+1. **Sensor**: run threat-hunter on a machine that sees the traffic (a switch mirror/SPAN port or the
+   gateway). Enable the IPS module only after a trial period, because it adds firewall rules automatically.
+2. **Collect logs**: forward servers' `auth.log` and web `access.log` to the log-sentinel host
+   (rsyslog, or a read-only shared folder).
+3. **Console**:
+   ```bash
+   python server.py --auth /logs/auth.log --access /logs/access.log \
+                    --alerts /opt/threat-hunter/alerts.json --host 0.0.0.0 --token "$(openssl rand -hex 16)"
+   ```
+   Open `http://<host>:8080/#token=<token>`. Keep it on the internal network or behind a VPN /
+   HTTPS reverse proxy; the token is a simple shared secret, not user accounts.
+4. **Respond**: P1 items (compromised login, ARP spoofing inside the LAN) need action the same day:
+   reset the account, isolate the machine, block the IP.
+
+The server is read-only: it never changes logs or firewall rules.
 
 ### Getting your logs
 
@@ -103,7 +158,10 @@ Rules live in [`sentinel/detect.py`](sentinel/detect.py) and are easy to extend.
 ## Project layout
 
 ```
-app.py                       Streamlit dashboard
+server.py                    security console server (stdlib) + /api/report
+web/                         console UI (HTML/CSS/JS, no external assets)
+sentinel/report.py           JSON report: metrics vs. reference range, exceptions, threats
+app.py                       Streamlit analyst workbench
 sentinel/parsers.py          auth.log, access log and threat-hunter alerts.json parsers -> pandas
 sentinel/detect.py           detection rules, correlation and threat scoring
 sentinel/geo.py              offline IP -> country lookup
