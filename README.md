@@ -23,7 +23,7 @@ interactive dark-mode dashboard.
 
 ## Türkçe özet
 
-log-sentinel, sunucu loglarını inceleyip saldırı belirtilerini gösteren bir güvenlik panelidir. SSH giriş kayıtlarını (`auth.log`), Nginx/Apache erişim loglarını ve threat-hunter'ın ürettiği `alerts.json` dosyasını okur. Brute-force denemelerini, web tarayıcılarını (scanner) ve SQL injection gibi saldırıları tespit eder, her IP'ye 0-100 arası bir tehdit puanı verir. Birden fazla kaynakta saldırgan görünen IP'leri de ayrıca listeler. Örnek verilerle geldiği için kendi logun olmadan da deneyebilirsin.
+log-sentinel, sunucu loglarını inceleyip saldırı belirtilerini gösteren bir güvenlik panelidir. SSH giriş kayıtlarını (`auth.log`), Nginx/Apache erişim loglarını ve threat-hunter'ın ürettiği `alerts.json` dosyasını okur. Brute-force denemelerini, web tarayıcılarını (scanner) ve SQL injection gibi saldırıları tespit eder, her IP'ye 0-100 arası bir tehdit puanı verir. Birden fazla kaynakta saldırgan görünen IP'leri de ayrıca listeler. Örnek verilerle geldiği için kendi logun olmadan da deneyebilirsin. Özellikle küçük ekiplerin ihtiyaç duyabileceği bir proje.
 
 ## Two ways to use it
 
