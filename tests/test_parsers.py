@@ -26,6 +26,13 @@ def test_auth_parses_only_sshd_events():
     assert df["timestamp"].dt.year.unique().tolist() == [2026]
 
 
+def test_auth_parses_sshd_session_lines():
+    line = "Dec 14 03:12:45 web01 sshd-session[1234]: Failed password for root from 192.0.2.7 port 50122 ssh2"
+    df = parse_auth_log([line], year=2026)
+    assert list(df["event"]) == ["failed_password"]
+    assert df.loc[0, "ip"] == "192.0.2.7"
+
+
 def test_auth_empty_input_has_columns():
     df = parse_auth_log([], year=2026)
     assert df.empty and "ip" in df.columns

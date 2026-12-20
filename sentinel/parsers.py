@@ -16,9 +16,10 @@ import pandas as pd
 # --- auth.log (sshd) -------------------------------------------------------
 
 # Example: "Dec 14 03:12:45 server sshd[1234]: Failed password for root from 1.2.3.4 port 5555 ssh2"
+# OpenSSH 9.8+ logs the same messages as "sshd-session[1234]".
 _SYSLOG_PREFIX = re.compile(
     r"^(?P<month>[A-Z][a-z]{2})\s+(?P<day>\d{1,2})\s+(?P<time>\d{2}:\d{2}:\d{2})\s+"
-    r"(?P<host>\S+)\s+sshd\[\d+\]:\s+(?P<msg>.*)$"
+    r"(?P<host>\S+)\s+sshd(?:-session)?\[\d+\]:\s+(?P<msg>.*)$"
 )
 
 _AUTH_EVENTS = [
